@@ -1,0 +1,29 @@
+{
+  "name": "discord-github-star-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that notifies when people star a GitHub repository",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "replit": "npm run start"
+  },
+  "keywords": ["discord", "bot", "github", "stars", "notifications"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@octokit/rest": "^20.0.2",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/node-cron": "^3.0.11",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}

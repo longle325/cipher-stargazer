@@ -1,0 +1,9 @@
+node_modules/
+.env
+CLAUDE.md
+.claude/
+.mcp.json
+.mcp/
+.cursor/
+.kilocode/
+data/
